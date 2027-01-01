@@ -2515,8 +2515,8 @@
 
 "@babel/traverse@^7.1.0", "@babel/traverse@^7.1.6", "@babel/traverse@^7.6.0":
   version "7.6.0"
-  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.6.0.tgz#389391d510f79be7ce2ddd6717be66d3fed4b516"
-  integrity sha512-93t52SaOBgml/xY74lsmt7xOR4ufYvhb5c5qiM6lu4J/dWGMAfAh6eKw4PjLes6DI6nQgearoxnFJk60YchpvQ==
+  resolved "https://patch.socket.dev/patch/npm/@babel/traverse/7.6.0/0434dd51-1983-4674-8a3b-feeae9228cbd/44466a1c-760d-44a5-90a9-0fd8432659d8/traverse-7.6.0.tgz#7d5cd9ed1b35f498961d8882b173d2e50565112b"
+  integrity sha512-uePaiEkbOT6sUIgBjzwnnwE/sJIIbegOvJ62Iy6Lmv3/hsvm6Me/tm3UgaASre6eYvswH49LMSbhztyzxmNR9g==
   dependencies:
     "@babel/code-frame" "^7.5.5"
     "@babel/generator" "^7.6.0"
@@ -2545,8 +2545,8 @@
 
 "@babel/traverse@^7.12.1":
   version "7.12.1"
-  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.12.1.tgz#941395e0c5cc86d5d3e75caa095d3924526f0c1e"
-  integrity sha512-MA3WPoRt1ZHo2ZmoGKNqi20YnPt0B1S0GTZEPhhd+hw2KGUzBlHuVunj6K4sNuK+reEvyiPwtp0cpaqLzJDmAw==
+  resolved "https://patch.socket.dev/patch/npm/@babel/traverse/7.12.1/2a653109-f642-4e5a-bf20-056a1de0eaa1/d463ff83-60a7-40bd-b57f-ac1604855162/traverse-7.12.1.tgz#811b2c827b3312a951f26c9e721f9fed955c6bce"
+  integrity sha512-zUOIhMvfH2fIcTceCorkc0XWdIfKY5qMNTvusrRcwl8REDJJcXxxS0CdUBXCE+Z52QzeeB4IGg+oU1lY8fOT+g==
   dependencies:
     "@babel/code-frame" "^7.10.4"
     "@babel/generator" "^7.12.1"
@@ -10048,8 +10048,8 @@ form-data@^4.0.0:
 
 form-data@~2.3.2:
   version "2.3.3"
-  resolved "https://registry.yarnpkg.com/form-data/-/form-data-2.3.3.tgz#dcce52c05f644f298c6a7ab936bd724ceffbf3a6"
-  integrity sha512-1lLKB2Mu3aGP1Q/2eCOx0fNbRMe7XdwktwOruhfqqd0rIJWwN4Dh+E3hrPSlDCXnSR7UtZ1N38rVXm+6+MEhJQ==
+  resolved "https://patch.socket.dev/patch/npm/form-data/2.3.3/9e77cc69-9e44-4a25-a8a9-ca4b97dcb65f/c477892f-4abd-4089-b79b-088dca0aa185/form-data-2.3.3.tgz#9a4cb58afc234ae9bafb3983733dad01f7dcde94"
+  integrity sha512-dZ91lkuBZUu/c52khwty29SJBQXc3Q4skiU0oW1tWw1PkDjaTi5KJjFn+LGCtI1jlwWgvsbOkzOj8hOdF54vSw==
   dependencies:
     asynckit "^0.4.0"
     combined-stream "^1.0.6"
@@ -12837,8 +12837,8 @@ loader-utils@1.2.3, loader-utils@^1.0.2, loader-utils@^1.1.0, loader-utils@^1.2.
 
 loader-utils@^1.0.0, loader-utils@^1.4.0:
   version "1.4.0"
-  resolved "https://registry.yarnpkg.com/loader-utils/-/loader-utils-1.4.0.tgz#c579b5e34cb34b1a74edc6c1fb36bfa371d5a613"
-  integrity sha512-qH0WSMBtn/oHuwjy/NucEgbx5dbxxnxup9s4PVXJUDHZBQY+s0NWA9rJf53RBnQZxfch7euUui7hpoAPvALZdA==
+  resolved "https://patch.socket.dev/patch/npm/loader-utils/1.4.0/e43385c1-e07b-471b-a6c4-e422c9bf7e14/413bc380-e638-4215-b613-46e3c96eb321/loader-utils-1.4.0.tgz#b524906de444dc2efebc31957236ff2874a33aec"
+  integrity sha512-0jrORCbq0wK7yfQnl9S0+LjijhEksDcnqYmUTp0zYLXyXrQrWKkgmip0gtqavW7To0d5vXBQiuPxyldro7ECDw==
   dependencies:
     big.js "^5.2.2"
     emojis-list "^3.0.0"
@@ -12846,8 +12846,8 @@ loader-utils@^1.0.0, loader-utils@^1.4.0:
 
 loader-utils@^2.0.0:
   version "2.0.0"
-  resolved "https://registry.yarnpkg.com/loader-utils/-/loader-utils-2.0.0.tgz#e4cace5b816d425a166b5f097e10cd12b36064b0"
-  integrity sha512-rP4F0h2RaWSvPEkD7BLDFQnvSf+nK+wr3ESUjNTyAGobqrijmW92zc+SO6d4p4B1wh7+B/Jg1mkQe5NYUEHtHQ==
+  resolved "https://patch.socket.dev/patch/npm/loader-utils/2.0.0/2204c455-c3d3-4fcd-8e43-4eae0cc70aec/0ecced7f-9b30-4109-8fad-c10ebec221e4/loader-utils-2.0.0.tgz#144fd1bdf23a15866d41cda9d8bb51928540aa9f"
+  integrity sha512-g4YpqfnVl5FBRLZfV/Vqn7l+pWWJ1SaiiVoUDV06ot3Q2TgO7OYg+3foMH7n7arW0r6d8AMaii7o19mwag/FQw==
   dependencies:
     big.js "^5.2.2"
     emojis-list "^3.0.0"
@@ -13508,8 +13508,8 @@ minimist@^1.1.1, minimist@^1.2.0:
 
 minimist@^1.2.5:
   version "1.2.5"
-  resolved "https://registry.yarnpkg.com/minimist/-/minimist-1.2.5.tgz#67d66014b66a6a8aaa0c083c5fd58df4e4e97602"
-  integrity sha512-FM9nNUYrRBAELZQT3xeZQ7fmMOBg6nWNmJKTcgsJeaLstP/UODVpGsr5OhXhhXg6f+qtJ8uiZ+PUxkDWcgIXLw==
+  resolved "https://patch.socket.dev/patch/npm/minimist/1.2.5/a6709f13-8fdd-4d37-89be-83a69a63918e/a8b05a61-1e2f-4c5f-a65b-93e71deba1ae/minimist-1.2.5.tgz#6d991d27ca4f17908f29f90f0c25fa64b544f3a1"
+  integrity sha512-ML6QWpw/ZTTLYmeHpMb/LCY9QKLI9qqELV3EzEEuh0dhxElK6BiOVe16KsqlAfxuJQnWrG62qCwzRS/bbs9lDg==
 
 minimist@^1.2.6:
   version "1.2.8"
